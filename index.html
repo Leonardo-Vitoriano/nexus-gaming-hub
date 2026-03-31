@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Premium Gaming Hub</title>
+    <meta name="description" content="Sua central premium para jogos e competições de eSports.">
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (Ícones clean e modernos) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fundo escuro imersivo que reage ao mouse -->
+    <div class="glow-cursor" id="glowCursor"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">NE<span>X</span>US</a>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#games">Lançamentos</a></li>
+                <li><a href="#comunidade">Comunidade</a></li>
+            </ul>
+            <button class="btn btn-primary" id="btnJoin">Junte-se à Batalha <i class="ph ph-sword"></i></button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="badge fade-in-up">🔥 A Nova Geração Está Aqui</span>
+                <h1 class="fade-in-up delay-1">Explore Um Novo Universo De <span class="text-gradient">Jogos</span></h1>
+                <p class="fade-in-up delay-2">Conecte-se com jogadores, descubra títulos independentes incríveis e melhore suas habilidades em nossa plataforma imersiva.</p>
+                <div class="hero-buttons fade-in-up delay-3">
+                    <button class="btn btn-primary btn-lg">Explorar Biblioteca <i class="ph ph-arrow-right"></i></button>
+                    <button class="btn btn-outline btn-lg"><i class="ph ph-play-circle"></i> Ver Trailer</button>
+                </div>
+            </div>
+            
+            <div class="hero-visual fade-in">
+                <!-- Imagem estilizada por CSS (usada como um bloco decorativo cibernético) -->
+                <div class="cyber-orb"></div>
+                <div class="cyber-ring"></div>
+            </div>
+        </section>
+
+        <section id="games" class="games-section">
+            <div class="section-header fade-in">
+                <h2>Em Destaque <i class="ph-fill ph-sparkle"></i></h2>
+                <a href="#" class="view-all">Ver Todos <i class="ph ph-caret-right"></i></a>
+            </div>
+
+            <div class="games-grid">
+                <!-- Game Card 1 -->
+                <div class="game-card fade-in">
+                    <div class="card-image bg-1"></div>
+                    <div class="card-content">
+                        <span class="genre">RPG Sci-Fi</span>
+                        <h3>Neon Protocol</h3>
+                        <p>Sobreviva a distopia num jogo de RPG profundo com sistema de stealth que desafia a mente.</p>
+                        <div class="card-footer">
+                            <span class="price">Gratuito</span>
+                            <button class="btn-icon"><i class="ph ph-download-simple"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 -->
+                <div class="game-card fade-in delay-1">
+                    <div class="card-image bg-2"></div>
+                    <div class="card-content">
+                        <span class="genre">Ação & Aventura</span>
+                        <h3>Ruins of Atalaya</h3>
+                        <p>Explore um mundo destruído empunhando magia antiga e lute contra deuses corrompidos.</p>
+                        <div class="card-footer">
+                            <span class="price">R$ 59,90</span>
+                            <button class="btn-icon"><i class="ph ph-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 -->
+                <div class="game-card fade-in delay-2">
+                    <div class="card-image bg-3"></div>
+                    <div class="card-content">
+                        <span class="genre">Multiplayer / FPS</span>
+                        <h3>Void Hunters</h3>
+                        <p>Competição implacável em gravidade zero. Junte-se ao seu esquadrão e domine a arena.</p>
+                        <div class="card-footer">
+                            <span class="price">Comprar Agora</span>
+                            <button class="btn-icon"><i class="ph ph-game-controller"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>NE<span>X</span>US</h2>
+                <p>O futuro do entretenimento interativo digital começa aqui. Desenvolvido para gamers hardcore.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="ph ph-discord-logo"></i></a>
+                <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                <a href="#"><i class="ph ph-youtube-logo"></i></a>
+                <a href="https://github.com/Leonardo-Vitoriano" target="_blank"><i class="ph ph-github-logo"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nexus Gaming. Desenvolvido por Leonardo Vitoriano. Código Aberto (MIT).</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
